@@ -1,0 +1,18 @@
+[
+  {"id": "Q1", "type": "direct factual",
+   "question": "What does the redo phase of ARIES replay, and when is a log record skipped?",
+   "expected_sources": ["labs/lab08/README.md"]},
+  {"id": "Q2", "type": "paraphrased",
+   "question": "After a crash, how does recovery re-apply logged changes so the database returns to its exact pre-crash state?",
+   "expected_sources": ["labs/lab08/README.md"]},
+  {"id": "Q3", "type": "two passages",
+   "question": "Which index suits write-heavy systems, and how does MVCC let readers see a consistent snapshot while writers keep working?",
+   "k": 5,
+   "expected_sources": ["labs/lab04/README.md", "labs/lab07/README.md"]},
+  {"id": "Q4", "type": "unrelated",
+   "question": "What is a good recipe for chocolate cake?",
+   "expected_sources": []},
+  {"id": "Q5", "type": "misleading (unsupported premise)",
+   "question": "Why does the Lab 4 B+ tree use the Raft consensus protocol to replicate its nodes?",
+   "expected_sources": []}
+]
